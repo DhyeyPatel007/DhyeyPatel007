@@ -1,60 +1,147 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Dhyey Patel — Mobile Apps, AI Voice Agents, Security Tools, and Vibe-Coded App Rescue" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-<img src="assets/hero.svg" width="100%" alt="Dhyey Patel — I build apps. Agents answer. Proof ships." />
+<br />
 
-<a href="mailto:dhyeypatel.work@gmail.com"><img src="https://img.shields.io/badge/EMAIL-dhyeypatel.work%40gmail.com-141414?style=for-the-badge&logo=gmail&logoColor=white" alt="Email dhyeypatel.work@gmail.com" /></a>
-<a href="https://www.fiverr.com/dhyey_2107"><img src="https://img.shields.io/badge/FIVERR-dhyey__2107-E11D48?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr dhyey_2107" /></a>
-<a href="https://github.com/AuraPPH"><img src="https://img.shields.io/badge/ORG-AuraPPH-141414?style=for-the-badge&logo=github&logoColor=white" alt="AuraPPH org" /></a>
-
-</div>
-
-## Now
-
-<!-- NOW:START -->
-- **Building:** AuraPPH open-source validation · VyapaarSetu for GHCI Round 2
-- **Security:** PHANTOM-BOX protocol missions · Muralla console
-- **Open source:** Daily real contributions toward GSoC 2027
-- **Available for:** Flutter MVPs · AI voice agents · vibe-coded app rescue
-<!-- NOW:END -->
-
-<sub>Updated daily · 19 Dec 2026</sub>
-
-## Selected work
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/DhyeyPatel007/phantom-box"><img src="assets/card-1.svg" width="100%" alt="PHANTOM-BOX — real-protocol security missions, 8 verified" /></a></td>
-<td width="50%"><a href="https://github.com/DhyeyPatel007/muralla"><img src="assets/card-2.svg" width="100%" alt="Muralla — security console for small banks" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/AuraPPH"><img src="assets/card-3.svg" width="100%" alt="AuraPPH — open-source validation research, contribute" /></a></td>
-<td width="50%"><a href="https://github.com/DhyeyPatel007/algoarena"><img src="assets/card-4.svg" width="100%" alt="AlgoArena — compile-verified coding judge" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/DhyeyPatel007/auditify-site"><img src="assets/card-5.svg" width="100%" alt="Auditify — website audit scanner, 36 checks" /></a></td>
-<td width="50%"><img src="assets/card-6.svg" width="100%" alt="VyapaarSetu — AI procurement, GHCI Round 2, private" /></td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="30%">
+      <sub><strong>EMAIL</strong></sub><br />
+      <a href="mailto:dhyeypatel.work@gmail.com"><code>dhyeypatel.work@gmail.com</code></a>
+    </td>
+    <td width="20%">
+      <sub><strong>FIVERR</strong></sub><br />
+      <a href="https://www.fiverr.com/dhyey_2107"><code>dhyey_2107</code></a>
+    </td>
+    <td width="24%">
+      <sub><strong>EDUCATION</strong></sub><br />
+      <code>VIT Bhopal · CSE '29</code>
+    </td>
+    <td width="26%">
+      <sub><strong>FOCUS</strong></sub><br />
+      <code>Mobile · AI Voice · Security</code>
+    </td>
+  </tr>
 </table>
 
-## Services
+<br />
 
-| Build | What you get |
-|---|---|
-| **Flutter MVP** | Android + iOS app with Firebase, shippable scope |
-| **AI voice agent** | Receptionist for calls and appointments, 24x7 |
-| **App rescue** | Fix broken Cursor / Claude Code / Lovable apps |
-| **SEO audit** | Technical, speed, UX report with action plan |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/now-header-light.svg" />
+  <img alt="NOW — Daily Status Log" src="./assets/now-header-dark.svg" width="100%" />
+</picture>
 
-Hire me on [Fiverr](https://www.fiverr.com/dhyey_2107) or email [dhyeypatel.work@gmail.com](mailto:dhyeypatel.work@gmail.com).
+<!-- DAILY UPDATE: Edit the values in the table below each day -->
+<table width="100%">
+  <tr>
+    <td width="16%"><code>DATE</code></td>
+    <td width="84%"><strong>2026-12-19</strong></td>
+  </tr>
+  <tr>
+    <td><code>TODAY</code></td>
+    <td>Building mobile apps, AI voice agents, and security tools</td>
+  </tr>
+  <tr>
+    <td><code>TRACKING</code></td>
+    <td>GSoC 2027 prep — Honeynet / Cowrie, OWASP, API Dash</td>
+  </tr>
+  <tr>
+    <td><code>STATUS</code></td>
+    <td>Available for builds and vibe-coded app rescue via email or Fiverr</td>
+  </tr>
+</table>
+<!-- END DAILY UPDATE -->
 
-## GSoC 2027
+<br />
 
-- **Honeynet Project / Cowrie** — primary · protocol emulation, deception telemetry
-- **OWASP** — backup · web and API security tooling
-- **API Dash** — third · Flutter API client
+### `01` — Selected Work
 
-Daily real contributions. No fake commits.
+<!-- Adjust any repository URL below if a repo slug differs from its display name -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="8%"><code>ID</code></th>
+      <th align="left" width="26%"><code>PROJECT</code></th>
+      <th align="left" width="44%"><code>NOTES / SIGNAL</code></th>
+      <th align="left" width="22%"><code>STATUS</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>01</code></td>
+      <td><a href="https://github.com/DhyeyPatel007/phantom-box"><strong>PHANTOM-BOX</strong></a></td>
+      <td><code>8 verified missions</code></td>
+      <td>Public</td>
+    </tr>
+    <tr>
+      <td><code>02</code></td>
+      <td><a href="https://github.com/DhyeyPatel007/auditify-site"><strong>Auditify</strong></a></td>
+      <td><code>36 checks</code></td>
+      <td>Public</td>
+    </tr>
+    <tr>
+      <td><code>03</code></td>
+      <td><a href="https://github.com/DhyeyPatel007/muralla"><strong>Muralla</strong></a></td>
+      <td>Security / engineering build</td>
+      <td>Public</td>
+    </tr>
+    <tr>
+      <td><code>04</code></td>
+      <td><a href="https://github.com/DhyeyPatel007/algoarena"><strong>AlgoArena</strong></a></td>
+      <td>Application build</td>
+      <td>Public</td>
+    </tr>
+    <tr>
+      <td><code>05</code></td>
+      <td><strong>AuraPPH</strong></td>
+      <td>Organization project</td>
+      <td><code>org</code></td>
+    </tr>
+    <tr>
+      <td><code>06</code></td>
+      <td><strong>VyapaarSetu</strong></td>
+      <td><code>GHCI Round 2</code></td>
+      <td><code>private</code></td>
+    </tr>
+  </tbody>
+</table>
 
-<img src="assets/stack.svg" width="100%" alt="Stack — Flutter, Dart, Firebase, Python, Node.js, Java, JavaScript, TypeScript, React, Linux, Git, VS Code, Figma" />
+<br />
 
-<a href="mailto:dhyeypatel.work@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build — dhyeypatel.work@gmail.com, Fiverr dhyey_2107" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-gsoc-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-gsoc-light.svg" />
+  <img alt="Vibe-Coded App Rescue workflow and GSoC 2027 targets: Honeynet / Cowrie, OWASP, and API Dash" src="./assets/focus-gsoc-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<table width="100%">
+  <tr>
+    <td width="53%" valign="top">
+      <sub><strong>WHAT I BUILD &amp; RESCUE</strong></sub><br /><br />
+      &bull;&nbsp; <strong>Mobile Apps</strong> — end-to-end engineering<br />
+      &bull;&nbsp; <strong>AI Voice Agents</strong> — conversational &amp; voice workflows<br />
+      &bull;&nbsp; <strong>Security Tools</strong> — defensive &amp; verification tooling<br />
+      &bull;&nbsp; <strong>Vibe-Coded App Rescue</strong> — fixing, stabilizing, and shipping broken vibe-coded apps
+    </td>
+    <td width="47%" valign="top">
+      <sub><strong>GSOC 2027 TARGETS</strong></sub><br /><br />
+      &bull;&nbsp; <strong>Honeynet / Cowrie</strong><br />
+      &bull;&nbsp; <strong>OWASP</strong><br />
+      &bull;&nbsp; <strong>API Dash</strong><br /><br />
+      <sub><strong>REACH OUT</strong></sub><br />
+      <a href="mailto:dhyeypatel.work@gmail.com">dhyeypatel.work@gmail.com</a> &nbsp;&middot;&nbsp; <a href="https://www.fiverr.com/dhyey_2107">fiverr.com/dhyey_2107</a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<p align="right">
+  <sub><code>DHYEY PATEL · VIT BHOPAL · CSE 2029 · GITHUB.COM/DHYEYPATEL007</code></sub>
+</p>
