@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230" role="img" aria-label="ALGOARENA">
+<style>.t{font-family:'Space Grotesk',Inter,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes sweep{from{transform:translateX(-220px) skewX(-18deg)}to{transform:translateX(760px) skewX(-18deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sweep{animation:sweep 4.5s ease-in-out infinite;animation-delay:1.7999999999999998s;opacity:.07}
+.bob{animation:bob 4s ease-in-out infinite;animation-delay:1.2000000000000002s}
+.spin{transform-origin:510px 58px;animation:spin 12s linear infinite}</style>
+<rect width="580" height="230" rx="24" fill="#F3E3C8"/>
+<rect class="sweep" x="0" y="-20" width="55" height="280" fill="#141414"/>
+<g class="spin" stroke="#141414" stroke-width="7" stroke-linecap="round"><path d="M510 30v56M482 58h56M490 38l40 40M530 38l-40 40"/></g>
+<text x="36" y="62" class="m" font-size="18" letter-spacing="4" fill="#6B6257">04 / SELECTED WORK</text>
+<text x="34" y="126" class="t" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#141414">ALGOARENA</text>
+<text x="36" y="162" class="t" font-size="21" fill="#6B6257">Compile-verified coding judge</text>
+<g class="bob"><rect x="36" y="182" width="149" height="32" rx="16" fill="#E11D48"/><text x="52" y="204" class="m" font-size="15" letter-spacing="2" fill="#FFF6E9">112 JAVA Qs</text></g>
+<text x="520" y="204" class="t" font-size="30" font-weight="700" fill="#141414">↗</text>
+</svg>

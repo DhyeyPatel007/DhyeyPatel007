@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+<style>.t{font-family:'Space Grotesk',Inter,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-1160px)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.marq{animation:marq 14s linear infinite}.floaty{animation:floaty 4s ease-in-out infinite}</style>
+<rect width="1200" height="210" rx="28" fill="#E11D48"/>
+<clipPath id="c"><rect width="1200" height="210" rx="28"/></clipPath>
+<g clip-path="url(#c)"><g class="marq t" font-size="72" font-weight="800" letter-spacing="-2" fill="#FFF6E9" opacity=".95">
+<text x="0" y="96">LET’S BUILD ✦ LET’S BUILD ✦ </text><text x="1160" y="96">LET’S BUILD ✦ LET’S BUILD ✦ </text><text x="2320" y="96">LET’S BUILD ✦ LET’S BUILD ✦ </text><text x="3480" y="96">LET’S BUILD ✦ LET’S BUILD ✦ </text></g></g>
+<g class="floaty"><rect x="56" y="128" width="560" height="52" rx="26" fill="#141414"/><text x="84" y="162" class="m" font-size="19" letter-spacing="1" fill="#FFF6E9">dhyeypatel.work@gmail.com</text></g>
+<text x="880" y="162" class="m" font-size="19" letter-spacing="3" fill="#FFF6E9">FIVERR ↗ dhyey_2107</text>
+</svg>
