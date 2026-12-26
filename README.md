@@ -1,0 +1,49 @@
+# Dhyey Patel
+
+Builder who ships with proof. Flutter apps, AI agents and open-source tools.
+B.Tech CSE, VIT Bhopal, India.
+
+- GitHub: https://github.com/DhyeyPatel007
+- X: https://x.com/Auditifyy
+- Email: dhyeypatel.work@gmail.com
+
+## Best projects
+
+- **TRIVENI / AuraPPH** — offline, deterministic blood-loss estimation research prototype. Synthetic validation only, no clinical claims. https://github.com/AuraPPH/aurapph-triveni-backend
+- **VyapaarSetu** — AI procurement team for small shops: voice order, parallel sourcing, negotiation, guardrails, pooling. https://vyapaarsetu-five.vercel.app
+- **Muralla** — detects and alerts on attacks, console only. https://muralla.krynex.in
+- **PHANTOM-BOX** — agent protocol missions, 8 verified.
+
+## Open source
+
+- External PRs merged: **2** (psf/black, secdev/scapy)
+- External PRs open: **15**
+- Pace: 10 real PRs/week, tests + recording from start, no padding.
+- GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
+
+## Announcements — contributors needed
+
+- **TRIVENI** needs contributors: 25 scoped issues, docs/tests/CLI/accessibility. External contributors merged: **2/20**. Start here: https://github.com/AuraPPH/aurapph-triveni-backend/issues/4
+- Synthetic data only. No clinical claims. Claim an issue before starting.
+
+## Daily log
+
+### 26 Dec 2026
+- TRIVENI external contributor PR #30 merged (canonical JSON tests, 98/98 unit tests). Contributors 2/20.
+- AG-BOSS claimed TRIVENI issue #8 and opened PR #31.
+- Cowrie `env` bug scoped for nightly GSoC slot; fix in progress.
+- VyapaarSetu 30s launch film delivered.
+- AirCatch Devpost pack ready, hard close 27 Dec 03:30 IST.
+
+### 25 Dec 2026
+- psf/black PR #5949 merged. secdev/scapy PR #5373 merged. External merged: 2/100.
+- Cowrie PR #40936 opened (tee -i fix, tests + recording).
+- Comments posted on all 16 open/merged PRs.
+- VyapaarSetu deployed live with transparent full-bleed team hero.
+- TRIVENI Rahul PR #29 opened, recording decision pending.
+
+### 24 Dec 2026
+- First external TRIVENI contributor merged (Hindi README PR #28). Contributors 1/20.
+- 25 scoped TRIVENI contributor issues created.
+- X profile converted to personal builder account.
+- Fiverr SEO batch saved on 4 gigs.
