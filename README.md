@@ -17,7 +17,7 @@ B.Tech CSE, VIT Bhopal, India.
 ## Open source
 
 - External PRs merged: **2** (psf/black, secdev/scapy)
-- External PRs open: **15**
+- External PRs open: **16**
 - Pace: 10 real PRs/week, tests + recording from start, no padding.
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
@@ -31,7 +31,7 @@ B.Tech CSE, VIT Bhopal, India.
 ### 26 Dec 2026
 - TRIVENI external contributor PR #30 merged (canonical JSON tests, 98/98 unit tests). Contributors 2/20.
 - AG-BOSS claimed TRIVENI issue #8 and opened PR #31.
-- Cowrie `env` bug scoped for nightly GSoC slot; fix in progress.
+- Cowrie PR #40945 opened (`env` operands/options fix, 10 new tests, recording linked). External PRs open: 16, merged: 2.
 - VyapaarSetu 30s launch film delivered.
 - AirCatch Devpost pack ready, hard close 27 Dec 03:30 IST.
 
