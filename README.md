@@ -17,16 +17,21 @@ B.Tech CSE, VIT Bhopal, India.
 ## Open source
 
 - External PRs merged: **2** (psf/black, secdev/scapy)
-- External PRs open: **16**
+- External PRs open: **17**
 - Pace: 10 real PRs/week, tests + recording from start, no padding.
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
 
-- **TRIVENI** needs contributors: 25 scoped issues, docs/tests/CLI/accessibility. External contributors merged: **2/20**. Start here: https://github.com/AuraPPH/aurapph-triveni-backend/issues/4
+- **TRIVENI** needs contributors: 25 scoped issues, docs/tests/CLI/accessibility. External contributors merged: **3/20**. Start here: https://github.com/AuraPPH/aurapph-triveni-backend/issues/4
 - Synthetic data only. No clinical claims. Claim an issue before starting.
 
 ## Daily log
+
+### 27 Dec 2026
+- Cowrie PR #40951 opened (`groups` named users / exact membership fix, tests + recording linked). External PRs open: 17, merged: 2.
+- TRIVENI PR #29 merged (plain-language GREY docs) and PR #31 merged (`--help` CLI handling). External contributors: 3/20.
+- Datasette PR #3299 received a positive review, no changes requested.
 
 ### 26 Dec 2026
 - TRIVENI external contributor PR #30 merged (canonical JSON tests, 98/98 unit tests). Contributors 2/20.
