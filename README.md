@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/working.gif" width="480" alt="Animated character working on a laptop"></p>
-
 # Dhyey Patel
 
 Builder who ships with proof. Flutter apps, AI agents and open-source tools.
