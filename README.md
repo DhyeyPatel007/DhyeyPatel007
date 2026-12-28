@@ -17,7 +17,7 @@ B.Tech CSE, VIT Bhopal, India.
 ## Open source
 
 - External PRs merged: **5** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2)
-- External PRs open: **16**
+- External PRs open: **17**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -28,8 +28,9 @@ B.Tech CSE, VIT Bhopal, India.
 ## Daily contributions
 
 ### 28 Dec 2026
-- DevTrack PRs #5474 and #5475 merged (AI CV grounding: audience/money claims, latency/throughput evidence gate). External PRs merged: 5, open: 16.
+- DevTrack PRs #5474 and #5475 merged (AI CV grounding: audience/money claims, latency/throughput evidence gate). External PRs merged: 5, open: 17.
 - Cowrie PR #40936 merged (`tee -i/--ignore-interrupts` fix).
+- Cowrie PR #40958 opened (`printf` negative `.*` precision fix).
 - DevTrack PRs #5474, #5475, #5476, #5477 opened (AI grounding, performance-evidence gate, repo-health signals, commit pagination; tests + recordings linked).
 - mitmproxy PR #8727 merge conflict fixed; checks green.
 - Datasette PR #3301 received a positive review, no changes requested.
