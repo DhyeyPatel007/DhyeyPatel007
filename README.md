@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/working.gif" width="640" alt="Animated character typing on a laptop: build, tests pass, PR opened"></p>
+
 # Dhyey Patel
 
 Builder who ships with proof. Flutter apps, AI agents and open-source tools.
