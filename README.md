@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/working.gif" width="640" alt="Animated character typing on a laptop: build, tests pass, PR opened"></p>
+<p align="center"><img src="assets/working.gif" width="480" alt="Animated character working on a laptop"></p>
 
 # Dhyey Patel
 
