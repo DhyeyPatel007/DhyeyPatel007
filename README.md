@@ -4,7 +4,7 @@ Builder who ships with proof. Flutter apps, AI agents and open-source tools.
 B.Tech CSE, VIT Bhopal, India.
 
 - GitHub: https://github.com/DhyeyPatel007
-- X: https://x.com/Auditifyy
+- X: https://x.com/buildwithdhyey
 - Email: dhyeypatel.work@gmail.com
 
 ## Best projects
