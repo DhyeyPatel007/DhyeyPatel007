@@ -16,8 +16,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ## Open source
 
-- External PRs merged: **6** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo)
-- External PRs open: **17**
+- External PRs merged: **7** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo, OWASP/Agentic-Threat-Auditor)
+- External PRs open: **81**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -28,10 +28,11 @@ B.Tech CSE, VIT Bhopal, India.
 ## Daily contributions
 
 ### 30 Dec 2026
+- OWASP/Agentic-Threat-Auditor PR #45 merged (reject header without colon instead of dropping it).
 - DefectDojo/django-DefectDojo PR #17281 merged (label the DataTables search box as a page filter).
-- mitmproxy PR #8785 opened (reject negative `body_size_limit` and `stream_large_bodies` values).
-- pypa/packaging PR #1671 closed by maintainer without merging.
-- External PRs merged: 6, open: 17.
+- 72 external PRs opened across small, medium and large open-source projects, each with reproduced bug, tests and recording or terminal output.
+- 5 PRs closed without merging: unjs automation policy (3), marshmallow assignment gate, pypa/packaging maintainer rejection.
+- External PRs merged: 7, open: 81.
 
 ### 29 Dec 2026
 - Cowrie PR #40961 opened (`tail` obsolete `+NUM` count and `NUMc`/`NUMl` for head and tail).
