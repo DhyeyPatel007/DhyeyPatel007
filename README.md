@@ -16,8 +16,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ## Open source
 
-- External PRs merged: **12** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×2, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger)
-- External PRs open: **71**
+- External PRs merged: **13** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×2, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test)
+- External PRs open: **70**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -26,6 +26,10 @@ B.Tech CSE, VIT Bhopal, India.
 - Synthetic data only. No clinical claims. Claim an issue before starting.
 
 ## Daily contributions
+
+### 31 Dec 2026
+- dart-lang/test PR #2871 merged (escape dollar signs when pretty-printing strings in matcher).
+- External PRs merged: 13, open: 70.
 
 ### 30 Dec 2026
 - projectdiscovery/ipranger PR #214 merged (return the IP for an IP with no hostname, and report added CIDRs as contained).
