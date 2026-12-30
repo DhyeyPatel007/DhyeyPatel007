@@ -32,7 +32,8 @@ B.Tech CSE, VIT Bhopal, India.
 - OWASP/APTS PR #88 merged (fix link checker false positives for code examples and query strings).
 - OWASP/Agentic-Threat-Auditor PR #45 merged (reject header without colon instead of dropping it).
 - DefectDojo/django-DefectDojo PR #17281 merged (label the DataTables search box as a page filter).
-- 72 external PRs opened across small, medium and large open-source projects, each with reproduced bug, tests and recording or terminal output.
+- 73 external PRs opened across small, medium and large open-source projects, with reproduced bugs, tests and recording or terminal output where applicable.
+- 11 formal PR reviews posted and 8 external issues opened.
 - 11 PRs closed without merging: unjs automation policy (6), marshmallow assignment gate, pypa/packaging maintainer rejection, AntennaPod maintainer decision (2), sqlmap maintainer fixed differently.
 - External PRs merged: 9, open: 76.
 
