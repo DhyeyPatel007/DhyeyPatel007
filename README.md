@@ -16,8 +16,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ## Open source
 
-- External PRs merged: **9** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo, OWASP/Agentic-Threat-Auditor, OWASP/APTS, OJ/gobuster)
-- External PRs open: **76**
+- External PRs merged: **10** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×2, OJ/gobuster)
+- External PRs open: **74**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -28,14 +28,15 @@ B.Tech CSE, VIT Bhopal, India.
 ## Daily contributions
 
 ### 30 Dec 2026
+- OWASP/APTS PR #90 merged (run unit tests in CI and handle escaped and stray backticks).
 - OJ/gobuster PR #687 merged (skip empty extensions from trailing commas and blank lines).
 - OWASP/APTS PR #88 merged (fix link checker false positives for code examples and query strings).
 - OWASP/Agentic-Threat-Auditor PR #45 merged (reject header without colon instead of dropping it).
 - DefectDojo/django-DefectDojo PR #17281 merged (label the DataTables search box as a page filter).
 - 73 external PRs opened across small, medium and large open-source projects, with reproduced bugs, tests and recording or terminal output where applicable.
 - 11 formal PR reviews posted and 8 external issues opened.
-- 11 PRs closed without merging: unjs automation policy (6), marshmallow assignment gate, pypa/packaging maintainer rejection, AntennaPod maintainer decision (2), sqlmap maintainer fixed differently.
-- External PRs merged: 9, open: 76.
+- 12 PRs closed without merging: unjs automation policy (6), marshmallow assignment gate, pypa/packaging maintainer rejection, AntennaPod maintainer decision (2), sqlmap maintainer fixed differently, datafaker reviewer decision.
+- External PRs merged: 10, open: 74.
 
 ### 29 Dec 2026
 - Cowrie PR #40961 opened (`tail` obsolete `+NUM` count and `NUMc`/`NUMl` for head and tail).
