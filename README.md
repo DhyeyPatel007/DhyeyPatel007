@@ -32,7 +32,7 @@ B.Tech CSE, VIT Bhopal, India.
 - DefectDojo/django-DefectDojo PR #17376 merged (bearer_cli warning findings with no CWE).
 - Cowrie discussion #40968 opened on the path to becoming a regular contributor.
 - OWASP/APTS PR #91 opened (check table body row column count in validator).
-- Formal review posted on OWASP/APTS PR #86 (advisory count in the version history row).
+- 11 formal PR reviews posted: OWASP/APTS #86, cowrie/cowrie #40965, mitmproxy/mitmproxy #8781 and #8797, foss42/apidash #2015, #2100, #2125 and #2127, DefectDojo/django-DefectDojo #17409 and #17421, OWASP/Nest #6373.
 - External PRs merged: 14, open: 70.
 
 ### 30 Dec 2026
