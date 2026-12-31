@@ -16,8 +16,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ## Open source
 
-- External PRs merged: **16** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×2, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
-- External PRs open: **69**
+- External PRs merged: **17** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×3, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
+- External PRs open: **68**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -26,6 +26,10 @@ B.Tech CSE, VIT Bhopal, India.
 - Synthetic data only. No clinical claims. Claim an issue before starting.
 
 ## Daily contributions
+
+### 1 Jan 2027
+- OWASP/APTS PR #91 merged (check table body row column count in validator).
+- External PRs merged: 17, open: 68.
 
 ### 31 Dec 2026
 - dart-lang/test PR #2871 merged (escape dollar signs in matcher descriptions).
@@ -51,7 +55,3 @@ B.Tech CSE, VIT Bhopal, India.
 - 13 PRs closed without merging: unjs automation policy (6), marshmallow assignment gate, pypa/packaging maintainer rejection, AntennaPod maintainer decision (2), sqlmap maintainer fixed differently, datafaker reviewer decision, more-itertools/more-itertools.
 - External PRs merged: 12, open: 71.
 
-### 29 Dec 2026
-- Cowrie PR #40961 opened (`tail` obsolete `+NUM` count and `NUMc`/`NUMl` for head and tail).
-- pypa/packaging PR #1671 opened (reject bool version parts in `from_parts` and `__replace__`).
-- External PRs merged: 5, open: 18.
