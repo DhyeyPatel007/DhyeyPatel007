@@ -16,8 +16,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ## Open source
 
-- External PRs merged: **14** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×2, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test)
-- External PRs open: **70**
+- External PRs merged: **16** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×2, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
+- External PRs open: **69**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -33,7 +33,10 @@ B.Tech CSE, VIT Bhopal, India.
 - Cowrie discussion #40968 opened on the path to becoming a regular contributor.
 - OWASP/APTS PR #91 opened (check table body row column count in validator).
 - 11 formal PR reviews posted: OWASP/APTS #86, cowrie/cowrie #40965, mitmproxy/mitmproxy #8781 and #8797, foss42/apidash #2015, #2100, #2125 and #2127, DefectDojo/django-DefectDojo #17409 and #17421, OWASP/Nest #6373.
-- External PRs merged: 14, open: 70.
+- cowrie/cowrie PR #40970 opened (uptime honours -p, -s, -h and -V like procps-ng).
+- kardeiz/sanitize-filename PR #18 merged (treat CONIN$ and CONOUT$ as reserved on Windows).
+- kardeiz/sanitize-filename PR #19 merged (truncation should not leave a trailing dot on Windows).
+- External PRs merged: 16, open: 69.
 
 ### 30 Dec 2026
 - projectdiscovery/ipranger PR #214 merged (return the IP for an IP with no hostname, and report added CIDRs as contained).
