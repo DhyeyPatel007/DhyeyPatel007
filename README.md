@@ -31,7 +31,7 @@ B.Tech CSE, VIT Bhopal, India.
 - OWASP/APTS PR #91 merged (check table body row column count in validator).
 - cowrie/cowrie PRs #40958 (printf negative .* precision), #40961 (tail obsolete +NUM count) and #40970 (uptime -p/-s/-h/-V) merged.
 - 9 external PRs opened: OWASP/APTS #92 (stop pinning the advisory count in the 0.1.0 row), #93 (table IDs should not validate themselves in cross-reference check) and #94 (recognise table separator rows with fewer than three hyphens); cowrie/cowrie #40974 (du counts the operand that was given), #40975 (free rejects bad options, adds -t and the long forms) and #40976 (ulimit reports the session limits as bash does); DefectDojo/django-DefectDojo #17452 (auditjs reads CWE when title starts with a CVE id), #17453 (eslint keeps each finding description to its own message) and #17454 (rubocop shows the real location in the finding description).
-- 10 formal PR reviews posted: cowrie/cowrie #40972, #40960 and #40963, OWASP/Nest #6497, #6400 and #6486, foss42/apidash #2059 and #2132, DefectDojo/django-DefectDojo #17430 and #17435.
+- 10 formal PR reviews posted: cowrie/cowrie #40972, #40960 and #40963, OWASP/Nest #6497, #6400 and #6486, foss42/apidash #2059 and #2132, DefectDojo/django-DefectDojo #17430 and #17435, plus a follow-up approval on OWASP/Nest #6486 after the fix landed.
 - External PRs merged: 20, open: 74.
 
 ### 31 Dec 2026
