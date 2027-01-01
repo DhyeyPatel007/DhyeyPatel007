@@ -17,7 +17,7 @@ B.Tech CSE, VIT Bhopal, India.
 ## Open source
 
 - External PRs merged: **17** (psf/black, secdev/scapy, cowrie/cowrie, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×3, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
-- External PRs open: **68**
+- External PRs open: **69**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -29,7 +29,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ### 1 Jan 2027
 - OWASP/APTS PR #91 merged (check table body row column count in validator).
-- External PRs merged: 17, open: 68.
+- OWASP/APTS PR #92 opened (stop pinning the advisory count in the 0.1.0 row).
+- External PRs merged: 17, open: 69.
 
 ### 31 Dec 2026
 - dart-lang/test PR #2871 merged (escape dollar signs in matcher descriptions).
