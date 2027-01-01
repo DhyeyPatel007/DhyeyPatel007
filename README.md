@@ -16,8 +16,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ## Open source
 
-- External PRs merged: **23** (psf/black, secdev/scapy, cowrie/cowrie ×4, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×6, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
-- External PRs open: **71**
+- External PRs merged: **28** (psf/black, secdev/scapy, cowrie/cowrie ×9, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×6, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
+- External PRs open: **66**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -29,7 +29,8 @@ B.Tech CSE, VIT Bhopal, India.
 
 ### 2 Jan 2027
 - OWASP/APTS PRs #92 (stop pinning the advisory count in the 0.1.0 row), #93 (table IDs should not validate themselves in cross-reference check) and #94 (recognise table separator rows with fewer than three hyphens) merged.
-- External PRs merged: 23, open: 71.
+- cowrie/cowrie PRs #40945 (env honours operands and options), #40951 (groups reports every named user, with exact membership), #40974 (du counts the operand that was given), #40975 (free rejects bad options, adds -t and the long forms) and #40976 (ulimit reports the session limits as bash does) merged.
+- External PRs merged: 28, open: 66.
 
 ### 1 Jan 2027
 - OWASP/APTS PR #91 merged (check table body row column count in validator).
