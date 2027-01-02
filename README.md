@@ -17,7 +17,7 @@ B.Tech CSE, VIT Bhopal, India.
 ## Open source
 
 - External PRs merged: **28** (psf/black, secdev/scapy, cowrie/cowrie ×9, devtrack ×2, DefectDojo/django-DefectDojo ×2, OWASP/Agentic-Threat-Auditor, OWASP/APTS ×6, OJ/gobuster, projectdiscovery/mapcidr, projectdiscovery/ipranger, dart-lang/test, kardeiz/sanitize-filename ×2)
-- External PRs open: **72**
+- External PRs open: **75**
 - GSoC 2027 targets: Honeynet/Cowrie, OWASP, API Dash.
 
 ## Announcements — contributors needed
@@ -30,9 +30,9 @@ B.Tech CSE, VIT Bhopal, India.
 ### 2 Jan 2027
 - OWASP/APTS PRs #92 (stop pinning the advisory count in the 0.1.0 row), #93 (table IDs should not validate themselves in cross-reference check) and #94 (recognise table separator rows with fewer than three hyphens) merged.
 - cowrie/cowrie PRs #40945 (env honours operands and options), #40951 (groups reports every named user, with exact membership), #40974 (du counts the operand that was given), #40975 (free rejects bad options, adds -t and the long forms) and #40976 (ulimit reports the session limits as bash does) merged.
-- 6 external PRs opened: cowrie/cowrie #40983 (which only names files that can be executed) and #40984 (uname accepts --version and the other long options GNU takes), DefectDojo/django-DefectDojo #17469 (trustwave keeps the same finding on different hosts separate) and #17478 (sslscan keeps the same finding on different hosts separate), OWASP/APTS #95 (ignore fenced code blocks in cross-reference check) and #96 (treat protocol-relative links as external in link checker).
-- 10 formal PR reviews posted: cowrie/cowrie #40891, #40935 and #40911, OWASP/Nest #6191 and #6509, foss42/apidash #1997, #2124 and #2135, DefectDojo/django-DefectDojo #17477 and #17467, plus follow-up approvals on DefectDojo/django-DefectDojo #17430 and #17467, OWASP/Nest #6191 and foss42/apidash #1997 after the fixes landed.
-- External PRs merged: 28, open: 72.
+- 9 external PRs opened: cowrie/cowrie #40983 (which only names files that can be executed), #40984 (uname accepts --version and the other long options GNU takes) and #40985 (cut accepts --complement, as GNU cut does), DefectDojo/django-DefectDojo #17469 (trustwave keeps the same finding on different hosts separate), #17478 (sslscan keeps the same finding on different hosts separate) and #17480 (pip-audit keeps the CVE and GHSA aliases of an advisory), OWASP/APTS #95 (ignore fenced code blocks in cross-reference check), #96 (treat protocol-relative links as external in link checker) and #97 (treat escaped backtick as literal in table validator).
+- 10 formal PR reviews posted: cowrie/cowrie #40891, #40935 and #40911, OWASP/Nest #6191 and #6509, foss42/apidash #1997, #2124 and #2135, DefectDojo/django-DefectDojo #17477 and #17467, plus follow-up approvals on DefectDojo/django-DefectDojo #17430, #17467 and #17477, OWASP/Nest #6191, foss42/apidash #1997, #2100, #2124 and #2135, and cowrie/cowrie #40891 after the fixes landed.
+- External PRs merged: 28, open: 75.
 
 ### 1 Jan 2027
 - OWASP/APTS PR #91 merged (check table body row column count in validator).
